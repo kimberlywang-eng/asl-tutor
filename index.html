@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASL Fingerspelling Tutor</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>ASL Fingerspelling Tutor</h1>
+        <p> Hold up one hand and make the letter shown. Hold it steady for a few seconds. </p>
+    </header>
+
+<main>
+    <!-- Left side of the page: the webcam with the hand skeleton drawn on top -->
+    <section class="camera">
+        <video id="webcam" autoplay playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <button id="startButton">Start Camera</button>
+    </section>
+
+    <!-- Right side of the page: the lesson -->
+    <section class="lesson">
+        <p class="label">Make the Letter</p>
+        <div id = "targetLetter">?</div>
+        <p id = "hint"> Click "Start Camera" to begin. </p>
+
+        <div class="progress"><div id = "progressBar"></div></div>
+        <p id="status"> Waiting for camera...</p>
+
+        <p class="label">I see</p>
+        <div id = "seenLetter">-</div>
+        <p id = "fingerReadout"></p>
+
+        <p>Score: <span id="score">0</span></p>
+        <button id="skipButton">Skip Letter</button>
+    </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
