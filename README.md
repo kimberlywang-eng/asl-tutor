@@ -4,7 +4,7 @@ A browser app that watches your hand through the webcam and teaches you ASL.
 Built with HTML, CSS, JavaScript and Google's MediaPipe Hand Landmarker. 
 
 Try it:
-Live at: https://kimberlywang-end.github.io/asl-tutor/
+Live at: https://kimberlywang-eng.github.io/asl-tutor/
 
 Run it locally:
 Open the folder in VS Code, right-click index.html, and choose "Open with Liver Server" on lower right corner of the VS Code software. 
